@@ -1,6 +1,6 @@
 # INFINITE-APPROXIMATION: code walkthrough
 
-Type a family of curves and see its orthogonal trajectories. Live site: https://ali-ioi.github.io/INFINITE-APPROXIMATION/
+Type a family of curves and see its orthogonal trajectories. Live site: https://rihito-ioi.github.io/INFINITE-APPROXIMATION/
 
 *Draft 1, 13 October 2026 (converted from Code-Walkthrough.docx and updated in December 2026 for the
 input limits, scientific notation, the Web Worker and the new page).*

@@ -2,7 +2,7 @@
 
 A step-by-step guide. No coding needed for steps 1–4.
 
-**Live site:** https://ali-ioi.github.io/INFINITE-APPROXIMATION/
+**Live site:** https://rihito-ioi.github.io/INFINITE-APPROXIMATION/
 
 ---
 
