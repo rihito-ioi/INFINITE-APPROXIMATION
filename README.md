@@ -4,7 +4,7 @@
 
 **Type a family of curves and see its orthogonal trajectories.**
 
-**Live site:** https://ali-ioi.github.io/INFINITE-APPROXIMATION/
+**Live site:** https://rihito-ioi.github.io/INFINITE-APPROXIMATION/
 **New here? Read [INSTRUCTIONS.md](INSTRUCTIONS.md).** How the code works: [docs/Code-Walkthrough.md](docs/Code-Walkthrough.md).
 
 ## Features
@@ -42,13 +42,13 @@ slope field; isoclines; envelope; a race of Euler, midpoint and RK4 with the mea
 
 | Page | What it is for |
 |---|---|
-| [Gallery](https://ali-ioi.github.io/INFINITE-APPROXIMATION/gallery.html) | 51 classic families. The equation is written by hand, the picture and the answer come from the engine. |
-| [Learn](https://ali-ioi.github.io/INFINITE-APPROXIMATION/learn.html) | six short lessons with live graphs, and seven common mistakes tested by the engine |
-| [Practice](https://ali-ioi.github.io/INFINITE-APPROXIMATION/practice.html) | solve with hints, find the wrong line, sketch first and compare, and a mystery curve for each day |
-| [Worksheet](https://ali-ioi.github.io/INFINITE-APPROXIMATION/worksheet.html) | print a set of problems with its answer sheet, or send the set to a class as one link |
-| [Lab](https://ali-ioi.github.io/INFINITE-APPROXIMATION/lab.html) | coordinate systems, flow, and electric charges that you can drag |
-| [Notebook](https://ali-ioi.github.io/INFINITE-APPROXIMATION/notebook.html) | your saved graphs, kept in your browser only |
-| [History](https://ali-ioi.github.io/INFINITE-APPROXIMATION/history.html) | six entries, each written from the original text or a translation of it |
+| [Gallery](https://rihito-ioi.github.io/INFINITE-APPROXIMATION/gallery.html) | 51 classic families. The equation is written by hand, the picture and the answer come from the engine. |
+| [Learn](https://rihito-ioi.github.io/INFINITE-APPROXIMATION/learn.html) | six short lessons with live graphs, and seven common mistakes tested by the engine |
+| [Practice](https://rihito-ioi.github.io/INFINITE-APPROXIMATION/practice.html) | solve with hints, find the wrong line, sketch first and compare, and a mystery curve for each day |
+| [Worksheet](https://rihito-ioi.github.io/INFINITE-APPROXIMATION/worksheet.html) | print a set of problems with its answer sheet, or send the set to a class as one link |
+| [Lab](https://rihito-ioi.github.io/INFINITE-APPROXIMATION/lab.html) | coordinate systems, flow, and electric charges that you can drag |
+| [Notebook](https://rihito-ioi.github.io/INFINITE-APPROXIMATION/notebook.html) | your saved graphs, kept in your browser only |
+| [History](https://rihito-ioi.github.io/INFINITE-APPROXIMATION/history.html) | six entries, each written from the original text or a translation of it |
 
 After the first visit the site also opens without a network (`sw.js`), the 3D view included.
 
@@ -76,7 +76,7 @@ web/worker.js       Web Worker that loads the engine and passes it requests
 web/ortho.js        Emscripten loader      } built by build.sh, committed
 web/ortho.wasm      the C++ engine          }
 web/vendor/katex/   KaTeX 0.19.1 (MIT): min.js, min.css, woff2 fonts, LICENSE; loaded only when steps are shown
-web/ds/             Rihito design system (rihito.css + self-hosted fonts, SIL OFL), synced from ALI-IOI.github.io/ds
+web/ds/             Rihito design system (rihito.css + self-hosted fonts, SIL OFL), synced from rihito-ioi.github.io/ds
 web/og-image.png    preview image for links (a screenshot of the app)
 src/                C++ source (all the logic)
   Tokenizer.*         scanner (a small DFA): text -> tokens; 300-character limit
@@ -112,7 +112,7 @@ build_native_tests.sh  builds and runs the tests with g++
 
 ## Use it
 
-- **Online:** https://ali-ioi.github.io/INFINITE-APPROXIMATION/
+- **Online:** https://rihito-ioi.github.io/INFINITE-APPROXIMATION/
 - **On your own computer:** the engine runs in a Web Worker, which browsers do not start from a file opened by
   double-click. Download the repository and serve the folder, for example `python -m http.server 8000`,
   then open http://localhost:8000/.
